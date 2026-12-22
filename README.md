@@ -1,65 +1,30 @@
-<div align="center">
- <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2,3,4,5,6,7,8,9&height=180&section=header&text=Rahul%20Kumar%20Manna&fontSize=40&fontAlignY=38&fontColor=FFFFFF&desc=Software%20Developer&descAlignY=60&descSize=18&descColor=FFFFFF" />
+# Rahul Kumar Manna
 
-</div>
+**Software Developer · C++ & Java · Computer Vision**
 
-<div align="center">
+I build and debug software for camera and video workflows. My work spans multithreaded C++, deep-learning inference with ONNX Runtime, and hands-on software testing. I also build web projects that are easy to try without an account.
 
-<p>
-  C++, Java, concurrency, and system-level development.
-</p>
+**[Visit my portfolio](https://rahul-manna-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/r-manna/)
 
-<p>
-  <a href="https://github.com/rkmana">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/r-manna/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+## Engineering focus
 
-</div>
+- **Systems development:** C, C++, Java, multithreading, and debugging on Linux and Windows.
+- **Computer vision:** Video search and camera analytics, including running trained models with ONNX Runtime.
+- **Testing and data:** API testing with Postman, software testing, and SQL / MySQL.
 
----
+## Featured work
 
-## About
+### Video Search
+A project that uses deep-learning models to search video and camera streams for people and objects matching a supported description. My portfolio includes an illustrated demo.
 
-I'm a Software Developer with hands-on experience in **C++, Java, software development, and software testing**.
+### Tuning Room
+A browser music and live-radio player. A Cloudflare Worker handles music requests, keeps credentials server-side, and enforces shared usage limits.  
+[Live demo](https://tuning-room.rkmanna-me.workers.dev/) · [Source](https://github.com/rkmana/music-player)
 
-I enjoy understanding how systems work internally, solving technical problems, debugging issues, and writing clean and efficient code. I’m continuously learning and improving my ability to build reliable software.
+### Still Atlas
+A photography gallery that loads images in batches as you scroll.  
+[Live demo](https://rkmana.github.io/infinite-scroll/) · [Source](https://github.com/rkmana/infinite-scroll)
 
-* Strong foundation in **C, C++, and Java**
-* Experience with **multithreading and concurrency**
-* Hands-on experience with **system-level development**
-* Familiar with **SQL and API testing**
-* Comfortable working with **Linux and Windows**
-* Focused on writing **clean, maintainable, and efficient code**
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" title="C" width="50" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" title="C++" width="50" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java" width="50" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" width="50" />
-</p>
-
-<br/>
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" width="50" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" title="Windows" width="50" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" title="Postman" width="50" />
-</p>
-
-</div>
+### Small Hours
+A quote generator with category filters, browser-local favorites, and keyboard-friendly controls.  
+[Live demo](https://rkmana.github.io/quote-generator/) · [Source](https://github.com/rkmana/quote-generator)
