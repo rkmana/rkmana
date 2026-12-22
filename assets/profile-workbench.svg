@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">Rahul Kumar Manna</title>
+  <desc id="desc">A typewriter-style developer profile header, set in a dark terminal frame.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#172a37"/>
+      <stop offset="1" stop-color="#101b28"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="22" fill="url(#panel)" stroke="#3e5363" stroke-width="2"/>
+  <path d="M1 57h958" stroke="#3e5363"/>
+  <g font-family="Courier New, Liberation Mono, monospace">
+    <circle cx="35" cy="29" r="4" fill="#8df1ca"/>
+    <circle cx="51" cy="29" r="4" fill="#7792a3"/>
+    <circle cx="67" cy="29" r="4" fill="#506e80"/>
+    <text x="91" y="35" fill="#b0c9d3" font-size="16" letter-spacing="1.5">DEVELOPER WORKBENCH</text>
+    <text x="53" y="140" fill="#8df1ca" font-size="51" font-weight="700">&gt;</text>
+    <text x="101" y="140" fill="#f1f7fa" font-size="55" font-weight="700" letter-spacing="-1">Rahul Kumar Manna</text>
+    <rect x="670" y="105" width="13" height="36" rx="2" fill="#8df1ca"/>
+    <path d="M101 162h757" stroke="#405667" stroke-dasharray="3 5"/>
+    <text x="101" y="202" fill="#b0c9d3" font-size="21" letter-spacing="1">C++  /  JAVA  /  COMPUTER VISION</text>
+  </g>
+</svg>

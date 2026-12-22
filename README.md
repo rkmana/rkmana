@@ -1,4 +1,4 @@
-# Rahul Kumar Manna
+# ![Rahul Kumar Manna](./assets/profile-workbench.svg)
 
 **Software Developer · C++ & Java · Computer Vision**
 
@@ -6,13 +6,13 @@ I build and debug software for camera and video workflows. My work spans multith
 
 **[Visit my portfolio](https://rahul-manna-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/r-manna/)
 
-## Engineering focus
+## `01` Engineering focus
 
 - **Systems development:** C, C++, Java, multithreading, and debugging on Linux and Windows.
 - **Computer vision:** Video search and camera analytics, including running trained models with ONNX Runtime.
 - **Testing and data:** API testing with Postman, software testing, and SQL / MySQL.
 
-## Featured work
+## `02` Featured work
 
 ### Video Search
 A project that uses deep-learning models to search video and camera streams for people and objects matching a supported description. My portfolio includes an illustrated demo.
