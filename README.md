@@ -17,9 +17,9 @@ I build and debug software for camera and video workflows. My work spans multith
 ### Video Search
 A project that uses deep-learning models to search video and camera streams for people and objects matching a supported description. My portfolio includes an illustrated demo.
 
-### Tuning Room
-A browser music and live-radio player. A Cloudflare Worker handles music requests, keeps credentials server-side, and enforces shared usage limits.  
-[Live demo](https://tuning-room.rkmanna-me.workers.dev/) · [Source](https://github.com/rkmana/music-player)
+### PokemonPedia
+A TypeScript Pokédex for exploring evolution families and comparing up to four Pokémon side by side.  
+[Live demo](https://pokemonpedia-kappa.vercel.app/)
 
 ### Still Atlas
 A photography gallery that loads images in batches as you scroll.  
